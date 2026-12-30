@@ -33,5 +33,3 @@ I'm a **Data Analyst** who turns raw data into clear insights and decisions. I c
 - LinkedIn: [Khan Altamash Samad](https://www.linkedin.com/in/altamash-khan-7299b1456)
 - Email: altamash900887@gmail.com
 - Portfolio: [your link]
-
-LOTS OF LOVE TO RECURITER WHO WILL GOING TO GIVE ME INTERNSHHIP AND PLACEMENTS
