@@ -35,4 +35,3 @@ I'm a **Data Analyst** who turns raw data into clear insights and decisions. I c
 - Portfolio: [your link]
 
 LOTS OF LOVE TO RECURITER WHO WILL GOING TO GIVE ME INTERNSHHIP AND PLACEMENTS
-BHAGWAN JAANE BHAIYA HAM KYA JAANE 
